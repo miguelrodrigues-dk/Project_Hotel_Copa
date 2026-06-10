@@ -1,0 +1,115 @@
+.radio-group {
+                display: flex;
+                gap: 15px;
+                align-items: center;
+            }
+/* custom.css */
+:root {
+  /* Cores base da Copa do Mundo */
+  --world-cup-green: #009b3a;
+  --world-cup-yellow: #fecb00;
+  --world-cup-blue: #4679df;
+}
+
+/* Animação que transita entre as cores da Copa no fundo */
+@keyframes mudarCoresCopaNavbar {
+  0%, 100% {
+    background-color: var(--world-cup-green);
+  }
+  33% {
+    background-color: var(--world-cup-blue);
+  }
+  66% {
+    background-color: var(--world-cup-yellow);
+  }
+}
+
+/* Aplica a animação e transições exclusivamente ao fundo da Navbar */
+.bg-brand {
+  animation: mudarCoresCopaNavbar 12s ease-in-out infinite;
+  transition: background-color 0.5s ease; /* Suaviza a troca de cor */
+}
+
+/* Força todos os textos, links e ícones da navbar a ficarem permanentemente brancos */
+.bg-brand .navbar-brand,
+.bg-brand .nav-link,
+.bg-brand .navbar-toggler,
+.bg-brand .navbar-toggler-icon {
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.1) !important; /* Suaviza a borda do botão mobile */
+}
+
+/* Garante que o efeito de passar o mouse (hover) mantenha uma boa visibilidade em branco */
+.bg-brand .nav-link:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Mantém o alinhamento do seu grupo de rádios fornecido */
+.radio-group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* custom.css */
+:root {
+  /* Override existing theme colors */
+  --bs-primary: #6f42c1;       /* Changes your primary color to purple */
+  --bs-primary-rgb: 111, 66, 193; /* Required for utilities using opacity */
+  
+  /* Add an entirely new color variable */
+  --custom-brand: #ff5722;
+}
+
+/* Use your new variable in a custom utility */
+.bg-brand {
+  background-color: var(--custom-brand);
+}
+
+
+/* custom.css */
+:root {
+  
+  --world-cup-green: #009b3a;
+  --world-cup-yellow: #fecb00;
+  --world-cup-blue: #4679df;
+  
+  /* Gradiente premium para efeitos */
+  --copa-gradient: linear-gradient(135deg, var(--world-cup-green) 0%, var(--world-cup-blue) 50%, var(--world-cup-yellow) 100%);
+}
+
+
+#salvar.btn-primary {
+  background: var(--world-cup-green) !important; 
+  border: 2px solid var(--world-cup-green) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 10px 24px !important;
+  border-radius: 8px !important; 
+  box-shadow: 0 4px 10px rgba(0, 155, 58, 0.2);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+
+#salvar.btn-primary:hover {
+  background: var(--copa-gradient) !important;
+  border-color: var(--world-cup-yellow) !important; 
+  color: #ffffff !important;
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 20px rgba(70, 121, 223, 0.4);
+}
+
+#salvar.btn-primary:active {
+  transform: translateY(1px); 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+.radio-group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
